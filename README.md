@@ -6,7 +6,7 @@ Most of my work has been in Python, but I've also spent time with C++, JavaScrip
 
 You can find them around here if you're curious:
 
-- [AgeiusVault](https://github.com/Schrodi-O-Ao/AgeiusVault) ([live version](https://6af7c1f609fe4e83a7360ecb--ageiusvault-frontend.netlify.app/))
+- [AgeiusVault](https://github.com/Schrodi-O-Ao/AgeiusVault) ([live version](https://ageiusvault-frontend.netlify.app/))
 - [Parallel Image Distance and KNN](https://github.com/Schrodi-O-Ao/Parallel-Image-Distance-and-KNN-Classification)
 - [TrafficLearner](https://github.com/Schrodi-O-Ao/TrafficLearner) ([live version](https://schrodi-o-ao.github.io/TrafficLearner/))
 
